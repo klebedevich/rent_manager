@@ -1,0 +1,23 @@
+PASS: two preloaded examples
+PASS: sample imported
+PASS: duplicate rejected
+PASS: no reminder before date fixed
+PASS: future reminder hidden
+PASS: reminder 13 days before due date
+PASS: stale fields requested
+PASS: missing revenue rejected
+PASS: negative revenue rejected
+PASS: 8 percent index
+PASS: 5 percent applied after index
+PASS: draft awaits approval
+PASS: base rent unchanged
+PASS: equal threshold does not increase
+PASS: above threshold increases
+PASS: adjustment regenerates draft
+PASS: save does not confirm
+PASS: confirm closes reminder
+PASS: repeat confirmation rejected
+PASS: independent KU request
+PASS: payment update without index
+TOTAL: 21 passed
+PASS: browser navigation and five screens using mocked API responses; no JavaScript page errors
