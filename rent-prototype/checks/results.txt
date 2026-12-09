@@ -16,8 +16,12 @@ PASS: above threshold increases
 PASS: adjustment regenerates draft
 PASS: save does not confirm
 PASS: confirm closes reminder
+PASS: next annual review scheduled
 PASS: repeat confirmation rejected
 PASS: independent KU request
 PASS: payment update without index
-TOTAL: 21 passed
+TOTAL: 22 passed
+PASS: Maven 3.9.11 / JDK 21: 9 JUnit and Spring MVC tests
+PASS: browser on the packaged JAR; partial rent and utilities payments, balances, rollover and saved history
 PASS: browser navigation and five screens using mocked API responses; no JavaScript page errors
+PASS: version 1.2.1 shows its version in the header, edits extracted terms from the card and saves utility amounts independently of an open review
